@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RM CAT PAWS — Shopify CSS</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: sans-serif; background: #f0f2ff; color: #1A1A2A; }
+  .top { background: #2B4A8A; padding: 1.2rem 1.5rem; text-align: center; }
+  .top h1 { color: white; font-size: 1.1rem; font-weight: 800; }
+  .top p { color: #B8C0E8; font-size: 0.78rem; margin-top: 0.3rem; }
+  .box { background: #fff8e6; border: 2px solid #f59e0b; border-radius: 12px; padding: 1.2rem; margin: 1rem; }
+  .box h2 { color: #92400e; font-size: 0.9rem; font-weight: 800; margin-bottom: 0.8rem; }
+  .step { display: flex; gap: 0.7rem; align-items: flex-start; margin-bottom: 0.55rem; font-size: 0.82rem; color: #78350f; line-height: 1.5; }
+  .n { background: #2B4A8A; color: white; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.72rem; flex-shrink: 0; margin-top: 0.1rem; }
+  .hint { background: #dcfce7; border: 2px solid #86efac; border-radius: 10px; padding: 0.9rem 1rem; margin: 0 1rem 0.8rem; font-size: 0.85rem; color: #15803d; font-weight: 800; text-align: center; }
+  .lbl { background: #2B4A8A; color: white; padding: 0.8rem 1rem; border-radius: 10px 10px 0 0; margin: 0 1rem 0; font-size: 0.8rem; font-weight: 800; display: flex; justify-content: space-between; align-items: center; }
+  .lbl span { color: #B8C0E8; font-size: 0.7rem; }
+  textarea { display: block; width: calc(100% - 2rem); margin: 0 1rem; height: 420px; background: #0d1117; color: #e6edf3; font-family: 'Courier New', monospace; font-size: 0.75rem; line-height: 1.75; padding: 1rem; border: 2px solid #2B4A8A; border-top: none; border-radius: 0 0 10px 10px; resize: none; outline: none; -webkit-user-select: all; user-select: all; }
+  .where { background: #eff6ff; border: 2px solid #B8C0E8; border-radius: 10px; padding: 1.1rem; margin: 1rem; }
+  .where h3 { color: #2B4A8A; font-size: 0.88rem; font-weight: 800; margin-bottom: 0.5rem; }
+  .where p { font-size: 0.8rem; color: #374151; line-height: 1.75; }
+  .where strong { color: #2B4A8A; }
+  .warning { background: #fef3c7; border: 1px solid #fbbf24; border-radius: 8px; padding: 0.8rem 1rem; margin: 0 1rem 1.5rem; font-size: 0.78rem; color: #92400e; line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>🐾 RM CAT PAWS — Full Shopify CSS</h1>
+  <p>All logo colors · No errors · Mobile copy ready</p>
+</div>
+
+<div class="box">
+  <h2>📱 How to Copy on Your Mobile:</h2>
+  <div class="step"><div class="n">1</div><div>Tap once inside the <strong>black box</strong> below — all text highlights automatically</div></div>
+  <div class="step"><div class="n">2</div><div>Long press → tap <strong>"Select All"</strong> if not already selected</div></div>
+  <div class="step"><div class="n">3</div><div>Tap <strong>"Copy"</strong> from the popup</div></div>
+  <div class="step"><div class="n">4</div><div>Go to Shopify → Customize → Theme Settings → Custom CSS</div></div>
+  <div class="step"><div class="n">5</div><div>Long press inside CSS box → <strong>Select All → Paste → Save</strong> ✅</div></div>
+</div>
+
+<div class="hint">👆 TAP THE BLACK BOX → It selects automatically → Long press → Copy</div>
+
+<div class="lbl">Full CSS Code — 200+ lines<span>Tap to select all</span></div>
+<textarea id="css" readonly onclick="this.select()" onfocus="this.select()">/* ================================================
+   RM CAT PAWS - Complete Shopify Store CSS
+   Navy: #2B4A8A | Lavender: #B8C0E8
+   Charcoal: #1A1A2A | Cream: #F8F7FF
+   ================================================ */
+
+/* BRAND COLOR VARIABLES */
+:root {
+  --color-base-accent-1: #2B4A8A;
+  --color-base-accent-2: #B8C0E8;
+  --color-base-text: #1A1A2A;
+  --color-base-background-1: #F8F7FF;
+  --color-base-background-2: #EEEEF8;
+  --color-base-outline-button-labels: #2B4A8A;
+  --color-base-solid-button-labels: #ffffff;
+}
+
+/* ALL LINKS */
+a { color: #2B4A8A; }
+a:hover { color: #3D5FA0; }
+
+/* BODY BACKGROUND */
+body { background-color: #F8F7FF; }
+
+/* ANNOUNCEMENT BAR */
+.announcement-bar {
+  background-color: #1E3570 !important;
+  color: #B8C0E8 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+}
+.announcement-bar__message {
+  color: #B8C0E8 !important;
+}
+.announcement-bar__message a {
+  color: #ffffff !important;
+}
+
+/* HEADER */
+.header {
+  border-bottom: 2px solid #B8C0E8 !important;
+  box-shadow: 0 2px 12px rgba(43,74,138,0.08) !important;
+  background-color: #ffffff !important;
+}
+.header__heading-link { color: #2B4A8A !important; }
+.header__menu-item {
+  color: #1A1A2A !important;
+  font-weight: 700 !important;
+}
+.header__menu-item:hover { color: #2B4A8A !important; }
+.header__icon { color: #2B4A8A !important; }
+
+/* ALL BUTTONS */
+.button,
+.button--primary,
+button[type="submit"],
+.shopify-payment-button__button,
+.cart__checkout-button,
+.product-form__submit {
+  background-color: #2B4A8A !important;
+  color: #ffffff !important;
+  border-color: #2B4A8A !important;
+  border-radius: 10px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.03em !important;
+  transition: all 0.25s ease !important;
+}
+.button:hover,
+.button--primary:hover,
+button[type="submit"]:hover,
+.cart__checkout-button:hover,
+.product-form__submit:hover {
+  background-color: #3D5FA0 !important;
+  border-color: #3D5FA0 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(43,74,138,0.3) !important;
+}
+.button--secondary,
+.button--outline {
+  background-color: transparent !important;
+  color: #2B4A8A !important;
+  border: 2px solid #2B4A8A !important;
+  border-radius: 10px !important;
+  font-weight: 800 !important;
+}
+.button--secondary:hover,
+.button--outline:hover {
+  background-color: #2B4A8A !important;
+  color: #ffffff !important;
+}
+
+/* PRODUCT CARDS */
+.card-wrapper,
+.card {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  border: 1.5px solid #DDE0F0 !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 2px 8px rgba(43,74,138,0.05) !important;
+}
+.card-wrapper:hover,
+.card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 16px 40px rgba(43,74,138,0.13) !important;
+  border-color: #B8C0E8 !important;
+}
+.card__heading,
+.card__heading a {
+  color: #1A1A2A !important;
+  font-weight: 700 !important;
+}
+.card__heading a:hover { color: #2B4A8A !important; }
+
+/* PRICE */
+.price__regular,
+.price-item--regular,
+.price--large {
+  color: #2B4A8A !important;
+  font-weight: 900 !important;
+}
+.price__sale,
+.price-item--sale {
+  color: #2B4A8A !important;
+  font-weight: 900 !important;
+}
+.price__compare {
+  color: #9098BA !important;
+}
+
+/* HERO BANNER */
+.banner__heading {
+  font-weight: 900 !important;
+  text-shadow: 0 2px 16px rgba(0,0,0,0.3) !important;
+}
+.banner__box {
+  background: rgba(43,74,138,0.55) !important;
+  backdrop-filter: blur(6px) !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(184,192,232,0.3) !important;
+}
+
+/* SECTION HEADINGS */
+.title,
+.collection__title {
+  color: #1A1A2A !important;
+  font-weight: 900 !important;
+}
+
+/* PRODUCT PAGE */
+.product__title {
+  color: #1A1A2A !important;
+  font-weight: 900 !important;
+}
+.product__price { color: #2B4A8A !important; font-weight: 900 !important; }
+
+/* SIZE / VARIANT PILLS */
+.variant-pills__label {
+  border-radius: 8px !important;
+  border-color: #DDE0F0 !important;
+  color: #1A1A2A !important;
+  font-weight: 700 !important;
+  transition: all 0.2s !important;
+}
+.variant-pills__label:hover {
+  border-color: #2B4A8A !important;
+  color: #2B4A8A !important;
+}
+.variant-pills__input:checked + .variant-pills__label {
+  background-color: #2B4A8A !important;
+  color: #ffffff !important;
+  border-color: #2B4A8A !important;
+}
+
+/* QUANTITY SELECTOR */
+.quantity__button {
+  color: #2B4A8A !important;
+  font-weight: 900 !important;
+}
+.quantity__input {
+  color: #2B4A8A !important;
+  font-weight: 900 !important;
+  border-color: #DDE0F0 !important;
+}
+
+/* CART */
+.cart-item__name {
+  color: #1A1A2A !important;
+  font-weight: 700 !important;
+}
+.cart__subtotal { color: #2B4A8A !important; font-weight: 900 !important; }
+.cart-notification__heading { color: #2B4A8A !important; }
+
+/* FORMS */
+.field__input,
+.select__select,
+input[type="email"],
+input[type="text"],
+input[type="tel"] {
+  border-color: #DDE0F0 !important;
+  border-radius: 8px !important;
+  color: #1A1A2A !important;
+}
+.field__input:focus,
+input[type="email"]:focus,
+input[type="text"]:focus {
+  border-color: #2B4A8A !important;
+  box-shadow: 0 0 0 2px rgba(43,74,138,0.15) !important;
+  outline: none !important;
+}
+
+/* BADGES */
+.badge {
+  background-color: #2B4A8A !important;
+  color: #ffffff !important;
+  border-radius: 6px !important;
+  font-weight: 800 !important;
+}
+.badge--sale {
+  background-color: #B8C0E8 !important;
+  color: #2B4A8A !important;
+}
+
+/* QUICK ADD */
+.quick-add__submit {
+  background-color: #2B4A8A !important;
+  color: #ffffff !important;
+  border-radius: 0 0 10px 10px !important;
+  font-weight: 800 !important;
+}
+.quick-add__submit:hover { background-color: #3D5FA0 !important; }
+
+/* FOOTER */
+.footer {
+  background-color: #1A1A2A !important;
+  color: #B8C0E8 !important;
+}
+.footer__heading {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.05em !important;
+}
+.footer__list a,
+.footer a {
+  color: #8A94CC !important;
+  transition: color 0.2s !important;
+}
+.footer__list a:hover,
+.footer a:hover { color: #B8C0E8 !important; }
+.footer__copyright {
+  color: #5A5F7A !important;
+  border-top: 1px solid rgba(255,255,255,0.07) !important;
+}
+
+/* PAGINATION */
+.pagination__item {
+  color: #2B4A8A !important;
+  border-color: #DDE0F0 !important;
+  border-radius: 8px !important;
+}
+.pagination__item--current {
+  background-color: #2B4A8A !important;
+  color: #ffffff !important;
+  border-color: #2B4A8A !important;
+}
+
+/* BREADCRUMB */
+.breadcrumbs,
+nav[aria-label="breadcrumbs"] a {
+  color: #9098BA !important;
+  font-size: 0.8rem !important;
+}
+
+/* MODAL */
+.cart-notification,
+.modal__content {
+  border-radius: 14px !important;
+  box-shadow: 0 20px 60px rgba(43,74,138,0.2) !important;
+}</textarea>
+
+<div class="where">
+  <h3>📍 Exact steps in Shopify:</h3>
+  <p>
+    1. Open Shopify Admin<br>
+    2. <strong>Online Store</strong> → <strong>Themes</strong><br>
+    3. Click <strong>Customize</strong><br>
+    4. In the left sidebar scroll to very bottom<br>
+    5. Tap <strong>Theme settings</strong><br>
+    6. Scroll down and find <strong>Custom CSS</strong><br>
+    7. Tap inside that box → long press → <strong>Select All → Paste</strong><br>
+    8. Tap <strong>Save</strong> button at top right ✅
+  </p>
+</div>
+
+<div class="warning">
+  ⚠️ <strong>Important:</strong> Make sure the CSS box is completely empty before pasting. Long press → Select All → Delete first, then paste the new code.
+</div>
+
+<script>
+  var ta = document.getElementById('css');
+  ta.addEventListener('click', function(){ this.select(); });
+  ta.addEventListener('focus', function(){ this.select(); });
+  ta.addEventListener('touchend', function(e){
+    var el = this;
+    setTimeout(function(){ el.select(); }, 50);
+  });
+</script>
+</body>
+</html>
